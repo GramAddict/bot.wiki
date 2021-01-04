@@ -1,7 +1,3 @@
-![Demo](https://github.com/GramAddict/bot/raw/master/res/demo.gif)
-
-Phone is acting itself, not even being connected to a computer with a cable. Looks amazing, doesn't it? Actually it's pretty simple to make this work...
-
 I will describe all the steps, assuming that `adb devices` command prints `List of devices attached`. If not, please go through the steps of How to install section. Also make sure that both device and computer are connected to the same WiFi network.
 
 1. Connect your device to the computer with a USB cable (unfortunately, you'll have to do this at least once until next device reboot). Confirm connection on the device.
