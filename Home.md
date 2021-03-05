@@ -1,4 +1,4 @@
-Welcome to the Insomniac wiki!
+Welcome to the GramAddict wiki!
 
 ### English
 [Add platform-tools path to the PATH environment variable](https://github.com/GramAddict/bot/wiki/Adding-platform-tools-to-the-PATH-environment-variable)
